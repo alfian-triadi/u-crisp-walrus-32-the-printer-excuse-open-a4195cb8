@@ -1,3 +1,4 @@
+// Entry: one breath, one printer, one deadline it can smell.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
